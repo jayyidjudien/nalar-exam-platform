@@ -50,16 +50,19 @@ export function createSeedDatabase(): DatabaseSchema {
     now.getTime() - 1 * 24 * 60 * 60 * 1000
   ).toISOString();
 
-  const adminHash = hashPassword("admin123");
+  const adminEmail = (process.env.ADMIN_EMAIL || "admin@nalar.ac.id").trim().toLowerCase();
+  const adminUsername = (process.env.ADMIN_USERNAME || "admin").trim().toLowerCase();
+  const adminName = (process.env.ADMIN_NAME || "Administrator NALAR").trim();
+  const adminHash = hashPassword(process.env.ADMIN_PASSWORD || "admin123");
   const pesertaHash = hashPassword("peserta123");
 
   return {
     users: [
       {
         user_id: "USR-ADM-001",
-        name: "Dr. Ratna Kusuma",
-        username: "admin",
-        email: "admin@nalar.ac.id",
+        name: adminName,
+        username: adminUsername,
+        email: adminEmail,
         password_hash: adminHash,
         role: "admin",
         status: "active",

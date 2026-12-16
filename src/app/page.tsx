@@ -163,7 +163,7 @@ export default function LoginPage() {
           </form>
 
           {/* Quick Demo Credentials Box */}
-          <div className="mt-6 border border-[#DCE5DD] bg-[#EAF0EA]/60 rounded-md p-4">
+          {/* <div className="mt-6 border border-[#DCE5DD] bg-[#EAF0EA]/60 rounded-md p-4">
             <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#183D30] mb-2.5">
               <ShieldCheck size={15} className="text-[#103D2E]" />
               Akun Demo Uji Coba
@@ -190,7 +190,7 @@ export default function LoginPage() {
                 </div>
               </button>
             </div>
-          </div>
+          </div> */}
         </div>
       </main>
 
